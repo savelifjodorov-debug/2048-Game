@@ -1,0 +1,24 @@
+{
+  "name": "2048-game",
+  "version": "1.0.0",
+  "description": "A browser-based clone of the classic 2048 puzzle game, built with vanilla JavaScript — no frameworks, just the DOM.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/savelifjodorov-debug/2048-Game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/savelifjodorov-debug/2048-Game/issues"
+  },
+  "homepage": "https://github.com/savelifjodorov-debug/2048-Game#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
